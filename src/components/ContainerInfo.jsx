@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import imgPortrait from '../assets/profile-portrait.webp'
 import myResume from '../resume/Federico-Redolfo-CV.pdf';
+import myResumeEn from '../resume/Federico-Redolfo-CV-EN.pdf';
 
 import react from "../assets/react.png";
 import angular from "../assets/angular.png";
@@ -21,7 +22,8 @@ const chips = [
 ];
 
 const ContainerInfo = () => {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  const isEnglish = i18n.language === "en"
 
   return (
     <section className="hero" id="home">
@@ -39,7 +41,7 @@ const ContainerInfo = () => {
               {t("containerInfo.viewProjects")}
               <i className="fa-solid fa-arrow-right" aria-hidden="true"></i>
             </a>
-            <a className="btn-outline" href={myResume} download="Federico-Redolfo-CV.pdf">
+            <a className="btn-outline" href={isEnglish ? myResumeEn : myResume} download={isEnglish ? "Federico-Redolfo-CV-EN.pdf" : "Federico-Redolfo-CV.pdf"}>
               {t("aboutMe.button")}
               <i className="fa-solid fa-download" aria-hidden="true"></i>
             </a>

@@ -124,9 +124,9 @@
         "place": "Dominican Republic",
         "period": "Jul 2026 – Present",
         "points": [
-          "End-to-end test automation with Cypress, TypeScript and Cucumber/Gherkin covering critical system flows.",
-          "API and backend service testing, using mocks to simulate responses and cover different scenarios.",
-          "Issue analysis and feature tracking within agile teams using GitLab repositories."
+          "End-to-end test automation with Cypress, TypeScript and Cucumber/Gherkin on critical flows of a large-scale project.",
+          "API and backend service testing with Postman and Cypress, using mocks and MongoDB test data while the backend is not yet in production.",
+          "Tests integrated into CI/CD pipelines with GitLab; issue analysis and debugging within agile teams."
         ]
       },
       "freelance": {
@@ -135,21 +135,21 @@
         "place": "Argentina",
         "period": "Feb 2024 – Present",
         "points": [
-          "Web-based medical records (EHR) platform for a trauma clinic: patients, appointments, medical histories, prescriptions and calendars.",
-          "REST APIs with Node.js and Express, plus relational database design and modeling.",
-          "E2E testing with Cypress and Gherkin, and ongoing maintenance of the system."
+          "Web-based medical records (EHR) platform for a trauma clinic: patients, appointments, medical histories, prescriptions and a self-service portal.",
+          "Frontend with React, TypeScript and Hooks; backend with Node.js and Express (REST APIs) and a relational database.",
+          "Court Center, a real estate site and a Tienda Nube e-commerce store (SEO and optimization), plus E2E tests with Cypress and Gherkin."
         ]
       },
       "kelsoft": {
         "role": "Full Stack Developer",
         "company": "Grupo Kelsoft",
         "place": "Argentina",
-        "period": "Jan 2023 – Present",
+        "period": "Jan 2023 – Jul 2026",
         "points": [
-          "Frontend applications with Angular, React and TypeScript, focused on improving user experience.",
-          "REST APIs, backend services and databases with Node.js, Supabase, PostgreSQL and MySQL.",
-          "Internal tools and browser extensions that automate searches, validations and repetitive tasks.",
-          "Deployment and maintenance on AWS, Vercel and Netlify."
+          "Internal Matcheador platform (React, TypeScript, Hooks) and its Chrome extension, used daily by about 100 users to analyze Mercado Libre listings.",
+          "Backend on Supabase (PostgreSQL): task loading exported to Mercado Libre, RPC functions to optimize queries, and a bot that notifies events to Slack.",
+          "Interfaces with Angular, React and TypeScript; REST APIs with Node.js, PostgreSQL and MySQL.",
+          "Git and GitHub with CI/CD; deployment on AWS, Vercel and Netlify."
         ]
       },
       "education": {

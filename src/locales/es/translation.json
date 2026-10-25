@@ -124,9 +124,9 @@
         "place": "República Dominicana",
         "period": "Jul 2026 – Presente",
         "points": [
-          "Pruebas automatizadas end-to-end con Cypress, TypeScript y Cucumber/Gherkin sobre flujos críticos del sistema.",
-          "Pruebas de APIs y servicios backend, con mocks para simular respuestas y cubrir distintos escenarios.",
-          "Análisis de issues y seguimiento de funcionalidades en equipos ágiles con repositorios GitLab."
+          "Pruebas automatizadas end-to-end con Cypress, TypeScript y Cucumber/Gherkin sobre flujos críticos de un proyecto de gran escala.",
+          "Pruebas de API y servicios backend con Postman y Cypress, con mocks y datos de prueba en MongoDB cuando el backend aún no está en producción.",
+          "Pruebas integradas en pipelines de CI/CD con GitLab; análisis y debugging de incidencias en equipos ágiles."
         ]
       },
       "freelance": {
@@ -135,21 +135,21 @@
         "place": "Argentina",
         "period": "Feb 2024 – Presente",
         "points": [
-          "Plataforma web de gestión médica (EHR) para un consultorio traumatológico: pacientes, turnos, historias clínicas, recetas y calendarios.",
-          "APIs REST con Node.js y Express, y diseño y modelado de bases de datos relacionales.",
-          "Pruebas E2E con Cypress y Gherkin, y mantenimiento evolutivo del sistema."
+          "Plataforma web de gestión médica (EHR) para un consultorio traumatológico: pacientes, turnos, historias clínicas, recetas y portal de autogestión.",
+          "Frontend con React, TypeScript y Hooks; backend con Node.js y Express (APIs REST) y base de datos relacional.",
+          "Court Center, Inmobiliaria y e-commerce en Tienda Nube (SEO y optimización), más pruebas E2E con Cypress y Gherkin."
         ]
       },
       "kelsoft": {
         "role": "Desarrollador Full Stack",
         "company": "Grupo Kelsoft",
         "place": "Argentina",
-        "period": "Ene 2023 – Presente",
+        "period": "Ene 2023 – Jul 2026",
         "points": [
-          "Aplicaciones frontend con Angular, React y TypeScript, orientadas a mejorar la experiencia de usuario.",
-          "APIs REST, servicios backend y bases de datos con Node.js, Supabase, PostgreSQL y MySQL.",
-          "Herramientas internas y extensiones de navegador que automatizan búsquedas, validaciones y tareas repetitivas.",
-          "Despliegue y mantenimiento en AWS, Vercel y Netlify."
+          "Plataforma interna Matcheador (React, TypeScript, Hooks) y su extensión de Chrome, usadas a diario por unos 100 usuarios para analizar publicaciones de Mercado Libre.",
+          "Backend en Supabase (PostgreSQL): carga de tareas exportadas a Mercado Libre, funciones RPC para optimizar consultas y un bot que notifica eventos a Slack.",
+          "Interfaces con Angular, React y TypeScript; APIs REST con Node.js, PostgreSQL y MySQL.",
+          "Git y GitHub con CI/CD; despliegue en AWS, Vercel y Netlify."
         ]
       },
       "education": {
