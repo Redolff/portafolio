@@ -55,9 +55,12 @@ const Tecnologias = () => {
             { name: "Cypress", icon: cypress },
             { name: "AWS", icon: aws },
             { name: "Vercel", icon: vercel },
-            { name: "Postman", icon: postman },
-            { name: "openAI", icon: chatgpt },
-            { name: "Claude", icon: claude }
+            { name: "Postman", icon: postman }
+        ],
+
+        ai: [
+            { name: "Claude", icon: claude },
+            { name: "OpenAI / ChatGPT", icon: chatgpt }
         ]
     };
 
@@ -69,6 +72,7 @@ const Tecnologias = () => {
             <div className="technologies-container">
 
                 <header className="technologies-header">
+                    <span className="section-eyebrow">// 04</span>
                     <h1>{t("technologies.title")}</h1>
                 </header>
 

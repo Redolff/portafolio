@@ -3,7 +3,8 @@
     "home": "Inicio",
     "aboutMe": "Sobre mí",
     "projects": "Proyectos",
-    "technologies": "Tecnologías"
+    "technologies": "Tecnologías",
+    "experience": "Experiencia"
   },
   "containerInfo": {
     "eyebrow": "SOFTWARE ENGINEER",
@@ -11,50 +12,83 @@
     "title": "Federico Redolfo",
     "subtitle": "Full Stack • QA Automation • API Testing",
     "description": "Desarrollo soluciones de software y automatizo pruebas para construir, mejorar y validar aplicaciones reales, combinando desarrollo full stack, integración de APIs y automatización de flujos.",
-    "button": "Contacto"
+    "button": "Contacto",
+    "viewProjects": "Ver proyectos",
+    "chips": {
+      "automation": "Automatización",
+      "ai": "IA"
+    }
   },
   "aboutMe": {
     "title": "Sobre mí",
-    "paragraph1": "Soy un Software Engineer con más de 4 años de experiencia, con un perfil orientado al desarrollo Full Stack, QA Automation y resolución de problemas de software.",
+    "paragraph1": "Soy Desarrollador de Software con más de 4 años de experiencia, con un perfil orientado al desarrollo Full Stack, QA Automation y resolución de problemas de software.",
     "paragraph2": "He trabajado en distintos contextos, desde el desarrollo y mantenimiento de herramientas para operaciones de Mercado Libre, hasta la creación de soluciones web y e-commerce como Freelance. Actualmente trabajo en Claro, participando en la automatización y validación de APIs y flujos de un proyecto de gran escala.",
     "paragraph3": "Esta diversidad me permitió desarrollar una forma de trabajo adaptable, combinando visión técnica y funcional para encontrar soluciones. Incorporo herramientas de Inteligencia Artificial en mi flujo de trabajo para aprender y optimizar procesos, manteniendo siempre el criterio técnico sobre las soluciones que implemento.",
-    "button": "Descargar CV"
+    "button": "Descargar CV",
+    "cards": {
+      "fullstack": {
+        "title": "Full Stack",
+        "text": "Aplicaciones web de punta a punta con React, Angular, Node.js, Supabase y bases de datos relacionales."
+      },
+      "qa": {
+        "title": "QA Automation",
+        "text": "Pruebas E2E y de API con Cypress, Cucumber/Gherkin y mocks sobre flujos críticos del sistema."
+      },
+      "ai": {
+        "title": "IA aplicada",
+        "text": "Uso Claude y ChatGPT en mi flujo de trabajo y automatizo procesos con IA, manteniendo el criterio técnico."
+      }
+    }
   },
   "projects": {
     "title": "Proyectos Destacados",
-    "items": [
-      {
+    "items": {
+      "isthar": {
         "title": "Isthar - QA Automation",
-        "description": "Proyecto empresarial de gran escala enfocado en la automatización y validación de flujos operativos. Desarrollo pruebas E2E y de API utilizando Cypress y Gherkin, integrando validaciones sobre interfaces, servicios externos y bases de datos. Trabajo junto al equipo de desarrollo para detectar errores y garantizar la estabilidad de los flujos antes de llegar a producción."
+        "description": "Proyecto empresarial de gran escala enfocado en la automatización y validación de flujos operativos. Desarrollo pruebas E2E y de API utilizando Cypress y Gherkin, integrando validaciones sobre interfaces, servicios externos y bases de datos. Trabajo junto al equipo de desarrollo para detectar errores y garantizar la estabilidad de los flujos antes de llegar a producción.",
+        "role": "QA Automation · E2E y API Testing"
       },
-      {
+      "matcheador": {
         "title": "Plataforma Matcheador",
-        "description": "Plataforma interna utilizada diariamente por analistas comerciales de Mercado Libre para analizar publicaciones y compararlas con la competencia. Reemplazó procesos basados en Excel y centralizó la gestión de iniciativas, tareas y resultados. Participé en el desarrollo full stack, optimización de la base de datos y diseño de la experiencia de usuario."
+        "description": "Plataforma interna utilizada diariamente por analistas comerciales de Mercado Libre para analizar publicaciones y compararlas con la competencia. Reemplazó procesos basados en Excel y centralizó la gestión de iniciativas, tareas y resultados. Participé en el desarrollo full stack, optimización de la base de datos y diseño de la experiencia de usuario.",
+        "role": "Desarrollo Full Stack"
       },
-      {
+      "extension": {
         "title": "Extension Matcheador",
-        "description": "Extensión avanzada de Google Chrome desarrollada para optimizar las tareas de coincidencia de productos en Mercado Libre. Lee dinámicamente tareas desde una base de datos y adapta su interfaz según el tipo de tarea, abriendo ventanas de comparación entre Mercado Libre y sus competidores."
+        "description": "Extensión avanzada de Google Chrome desarrollada para optimizar las tareas de coincidencia de productos en Mercado Libre. Lee dinámicamente tareas desde una base de datos y adapta su interfaz según el tipo de tarea, abriendo ventanas de comparación entre Mercado Libre y sus competidores.",
+        "role": "Desarrollo Full Stack"
       },
-      {
+      "consultorio": {
         "title": "Consultorio CM&T",
-        "description": "Sistema de gestión desarrollado para digitalizar la operación de un consultorio traumatológico. Centraliza pacientes, profesionales, turnos e historias clínicas, e incluye un portal de autogestión para pacientes. Proyecto freelance desarrollado desde cero y actualmente en producción."
+        "description": "Sistema de gestión desarrollado para digitalizar la operación de un consultorio traumatológico. Centraliza pacientes, profesionales, turnos e historias clínicas, e incluye un portal de autogestión para pacientes. Proyecto freelance desarrollado desde cero y actualmente en producción.",
+        "role": "Desarrollo Full Stack"
       },
-      {
+      "courtcenter": {
         "title": "Court Center",
-        "description": "Sistema de gestión desarrollado para digitalizar la operación de un club de pádel. Centraliza reservas, turnos, clases y administración de canchas desde una única plataforma. Proyecto freelance desarrollado desde cero y actualmente en producción."
+        "description": "Sistema de gestión desarrollado para digitalizar la operación de un club de pádel. Centraliza reservas, turnos, clases y administración de canchas desde una única plataforma. Proyecto freelance desarrollado desde cero y actualmente en producción.",
+        "role": "Desarrollo Full Stack"
       },
-      {
+      "pola": {
         "title": "Pola Outfits",
-        "description": "Desarrollo y optimización de un e-commerce sobre Tienda Nube, incluyendo organización y gestión del catálogo, personalización del diseño y código de la tienda, y mejoras continuas en la navegación y experiencia de compra. Actualmente continúo brindando soporte y acompañando la evolución de la plataforma."
+        "description": "Desarrollo y optimización de un e-commerce sobre Tienda Nube, incluyendo organización y gestión del catálogo, personalización del diseño y código de la tienda, y mejoras continuas en la navegación y experiencia de compra. Actualmente continúo brindando soporte y acompañando la evolución de la plataforma.",
+        "role": "Desarrollo E-commerce"
       },
-      {
-        "title": "Test Técnico",
-        "description": "Plataforma de evaluación técnica para candidatos de desarrollo frontend (React) y backend (Python). Incluye pruebas automáticas que brindan retroalimentación instantánea e integración con un backend que envía los resultados por correo electrónico."
+      "inmobiliaria": {
+        "title": "Inmobiliaria",
+        "role": "Desarrollo Full Stack · Demo",
+        "description": "Sitio web y catálogo de propiedades para una inmobiliaria. Incluye búsqueda con filtros, fichas de detalle, formulario de contacto y un panel de administración para publicar, editar y destacar propiedades. Proyecto de demostración desarrollado desde cero."
       }
-    ],
+    },
     "buttons": {
-      "moreInfo": "Más información",
-      "visit": "Visitar"
+      "details": "Ver detalle",
+      "visit": "Visitar sitio",
+      "code": "Ver código",
+      "close": "Cerrar"
+    },
+    "filters": {
+      "all": "Todos",
+      "professional": "Profesional",
+      "freelance": "Freelance"
     }
   },
   "technologies": {
@@ -62,7 +96,8 @@
     "categories": {
       "frontend": "Frontend",
       "backend": "Backend & Base de Datos",
-      "tools": "Herramientas & Infraestructura"
+      "tools": "Herramientas & Infraestructura",
+      "ai": "IA & Automatización"
     }
   },
   "contact": {
@@ -75,6 +110,55 @@
     "sending": "Enviando...",
     "success": "Mensaje enviado correctamente",
     "error": "Algo salió mal, por favor inténtalo de nuevo más tarde.",
-    "incomplete": "Debes completar todos los campos"
+    "incomplete": "Debes completar todos los campos",
+    "whatsappMessage": "Hola Federico, vi tu portfolio y me gustaría contactarte.",
+    "emailDirect": "Email",
+    "orForm": "O dejame un mensaje por acá:"
+  },
+  "experience": {
+    "title": "Experiencia",
+    "items": {
+      "claro": {
+        "role": "QA Automation Engineer",
+        "company": "Claro",
+        "place": "República Dominicana",
+        "period": "Jul 2026 – Presente",
+        "points": [
+          "Pruebas automatizadas end-to-end con Cypress, TypeScript y Cucumber/Gherkin sobre flujos críticos del sistema.",
+          "Pruebas de APIs y servicios backend, con mocks para simular respuestas y cubrir distintos escenarios.",
+          "Análisis de issues y seguimiento de funcionalidades en equipos ágiles con repositorios GitLab."
+        ]
+      },
+      "freelance": {
+        "role": "Desarrollador Full Stack",
+        "company": "Freelance",
+        "place": "Argentina",
+        "period": "Feb 2024 – Presente",
+        "points": [
+          "Plataforma web de gestión médica (EHR) para un consultorio traumatológico: pacientes, turnos, historias clínicas, recetas y calendarios.",
+          "APIs REST con Node.js y Express, y diseño y modelado de bases de datos relacionales.",
+          "Pruebas E2E con Cypress y Gherkin, y mantenimiento evolutivo del sistema."
+        ]
+      },
+      "kelsoft": {
+        "role": "Desarrollador Full Stack",
+        "company": "Grupo Kelsoft",
+        "place": "Argentina",
+        "period": "Ene 2023 – Presente",
+        "points": [
+          "Aplicaciones frontend con Angular, React y TypeScript, orientadas a mejorar la experiencia de usuario.",
+          "APIs REST, servicios backend y bases de datos con Node.js, Supabase, PostgreSQL y MySQL.",
+          "Herramientas internas y extensiones de navegador que automatizan búsquedas, validaciones y tareas repetitivas.",
+          "Despliegue y mantenimiento en AWS, Vercel y Netlify."
+        ]
+      },
+      "education": {
+        "role": "Técnico Universitario en Desarrollo de Aplicaciones Informáticas",
+        "company": "Universidad del Centro de la Provincia de Buenos Aires",
+        "place": "Argentina",
+        "period": "2020 – 2024",
+        "points": []
+      }
+    }
   }
 }

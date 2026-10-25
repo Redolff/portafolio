@@ -40,6 +40,7 @@ const NavBar = () => {
     return (
         <Navbar expand='md' className={scroll ? "scrolled" : ""}>
             <Container>
+                <Navbar.Toggle aria-controls="basic-navbar-nav" />
                 <Navbar.Collapse id="basic-navbar-nav">
                     <Nav className="me-auto">
                         <Nav.Link
@@ -60,9 +61,17 @@ const NavBar = () => {
                             {t("navbar.aboutMe")}
                         </Nav.Link>
                         <Nav.Link
+                            href="#experience"
+                            className={
+                                activeLink === 'experience' ? "active navbar-link" : "navbar-link"
+                            }
+                            onClick={() => onUpdateActivateLink("experience")}>
+                            {t("navbar.experience")}
+                        </Nav.Link>
+                        <Nav.Link
                             href="#projects"
                             className={
-                                activeLink === 'Projects' ? 'active navbar-link' : 'navbar-link'
+                                activeLink === 'projects' ? 'active navbar-link' : 'navbar-link'
                             }
                             onClick={() => onUpdateActivateLink("projects")}>
                             {t("navbar.projects")}
@@ -80,6 +89,7 @@ const NavBar = () => {
                     <div className="lang-dropdown">
                         <button
                             className="lang-selected"
+                            aria-label="Language"
                             onClick={() => setOpen(!open)}
                         >
                             {currentLang === "es" ? "🇪🇸" : "🇬🇧"}
@@ -105,10 +115,10 @@ const NavBar = () => {
 
                     <span className="navbar-text navbar-mobile-tools">
                         <div className="social-icon">
-                            <a href="https://www.linkedin.com/in/federico-nahuel-redolfo/" target="blank">
+                            <a href="https://www.linkedin.com/in/federico-nahuel-redolfo/" target="_blank" rel="noopener noreferrer">
                                 <i className="fa-brands fa-linkedin-in" aria-hidden="true"></i>
                             </a>
-                            <a href="https://github.com/Redolff" target="blank">
+                            <a href="https://github.com/Redolff" target="_blank" rel="noopener noreferrer">
                                 <i className="fa-brands fa-github" aria-hidden="true"></i>
                             </a>
                             <a href="#contact">

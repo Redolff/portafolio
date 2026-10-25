@@ -69,6 +69,7 @@ Design, development and management of an online store.
 The portfolio is organized into different sections:
 
 - About Me
+- Experience (timeline)
 - Projects
 - Technologies
 - Contact
@@ -80,4 +81,19 @@ The application supports multiple languages through internationalization.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/Redolff/portafolio.git
+cd portafolio
+```
+
+Install dependencies and start the dev server:
+
+```bash
+npm install
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```

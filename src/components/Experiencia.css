@@ -1,0 +1,88 @@
+/************ Experience ************/
+
+.experience-section {
+  --line: rgba(3, 105, 161, 0.28);
+  padding-top: 24px;
+  padding-bottom: 140px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 860px;
+  margin: 0;
+  padding: 0 0 0 34px;
+  list-style: none;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  left: 7px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--accent), var(--line));
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 38px;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 6px;
+  left: -34px;
+  width: 16px;
+  height: 16px;
+  border: 3px solid var(--accent);
+  border-radius: 50%;
+  background: var(--background);
+}
+
+.timeline-item:first-child .timeline-dot {
+  background: var(--accent);
+  box-shadow: 0 0 0 6px rgba(56, 189, 248, 0.28);
+}
+
+.timeline-period {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.timeline-item h2 {
+  margin: 0;
+  font-family: inherit;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.experience-section p.timeline-company {
+  margin: 4px 0 12px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.timeline-item ul {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--text-secondary);
+}
+
+.timeline-item ul li {
+  margin-bottom: 6px;
+  line-height: 1.65;
+}
+
+.timeline-item-education p.timeline-company {
+  margin-bottom: 0;
+}

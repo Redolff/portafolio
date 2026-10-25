@@ -4,17 +4,21 @@ export const useScrollEffect = (data) => {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      const element = document.querySelector(`.${data}`);
-      const elementPosition = element.offsetTop;
-      const offset = window.innerHeight / 2;
-      if (window.pageYOffset > elementPosition - offset) {
-        setVisible(true);
-      }
-    };
+    const element = document.querySelector(`.${data}`);
+    if (!element) return;
 
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.1 }
+    );
+
+    observer.observe(element);
+    return () => observer.disconnect();
   }, [data]);
 
   return [visible];

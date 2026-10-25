@@ -1,80 +1,164 @@
 {
-    "navbar": {
-        "home": "Home",
-        "aboutMe": "About Me",
-        "projects": "Projects",
-        "technologies": "Technologies"
-    },
-    "containerInfo": {
-        "eyebrow": "SOFTWARE ENGINEER",
-        "experience": "+4 years of experience",
-        "title": "Federico Redolfo",
-        "subtitle": "Full Stack • QA Automation • API Testing",
-        "description": "I build software solutions and automate tests to develop, improve and validate real-world applications, combining full-stack development, API integration and workflow automation.",
-        "button": "Contact"
-    },
-    "aboutMe": {
-        "title": "About Me",
-        "paragraph1": "I am a software engineer with more than 4 years of experience, specializing in full-stack development, QA automation, and software troubleshooting.",
-        "paragraph2": "I have worked in a variety of settings, ranging from developing and maintaining tools for Mercado Libre’s operations to creating web and e-commerce solutions as a freelancer. I currently work at Claro, where I am involved in the automation and validation of APIs and workflows for a large-scale project.",
-        "paragraph3": "This diversity allowed me to develop a flexible approach to my work, combining technical and functional insights to find solutions. I incorporate artificial intelligence tools into my workflow to learn from and optimize processes, while always maintaining a technical perspective on the solutions I implement.",
-        "button": "Download Resume"
-    },
-    "projects": {
-        "title": "Featured Projects",
-        "items": [
-            {
-                "title": "Isthar - QA Automation",
-                "description": "Large-scale enterprise project focused on automating and validating operational workflows. I develop E2E and API tests using Cypress and Gherkin, integrating validations across interfaces, external services, and databases. I work closely with the development team to identify issues and ensure workflow stability before production."
-            },
-            {
-                "title": "Matcheador Platform",
-                "description": "Internal platform used daily by Mercado Libre commercial analysts to analyze listings and compare them with competitors. It replaced Excel-based processes and centralized the management of initiatives, tasks, and results. I contributed to full-stack development, database optimization, and user experience design."
-            },
-            {
-                "title": "Matcheador Extension",
-                "description": "Advanced Google Chrome extension developed to optimize product matching tasks at Mercado Libre. It dynamically reads tasks from a database and adapts its interface according to the task type, opening comparison windows between Mercado Libre and its competitors."
-            },
-            {
-                "title": "Consultorio CM&T",
-                "description": "Management system developed to digitalize the operations of a trauma clinic. It centralizes patients, professionals, appointments, and medical records, and includes a self-service portal for patients. Freelance project developed from scratch and currently in production."
-            },
-            {
-                "title": "Court Center",
-                "description": "Management system developed to digitalize the operations of a padel club. It centralizes court reservations, bookings, classes, and court management within a single platform. Freelance project developed from scratch and currently in production."
-            },
-            {
-                "title": "Pola Outfits",
-                "description": "Development and optimization of an e-commerce store built on Tienda Nube, including catalog organization and management, store design and code customization, and continuous improvements to navigation and shopping experience. I currently provide ongoing support and contribute to the platform's evolution."
-            },
-            {
-                "title": "Technical Assessment",
-                "description": "Technical assessment platform for frontend (React) and backend (Python) development candidates. Includes automated tests that provide instant feedback and backend integration for sending results via email."
-            }
-        ],
-        "buttons": {
-            "moreInfo": "More Info",
-            "visit": "Visit"
-        }
-    },
-    "technologies": {
-        "title": "Technologies",
-        "categories": {
-            "frontend": "Frontend",
-            "backend": "Backend & Databases",
-            "tools": "Tools & Infrastructure"
-        }
-    },
-    "contact": {
-        "title": "Contact",
-        "firstName": "First Name",
-        "lastName": "Last Name",
-        "email": "Email Address",
-        "message": "Message",
-        "send": "Send",
-        "sending": "Sending...",
-        "success": "Message sent successfully",
-        "error": "Something went wrong, please try again later.",
-        "incomplete": "You must complete all the fields"
+  "navbar": {
+    "home": "Home",
+    "aboutMe": "About Me",
+    "projects": "Projects",
+    "technologies": "Technologies",
+    "experience": "Experience"
+  },
+  "containerInfo": {
+    "eyebrow": "SOFTWARE ENGINEER",
+    "experience": "+4 years of experience",
+    "title": "Federico Redolfo",
+    "subtitle": "Full Stack • QA Automation • API Testing",
+    "description": "I build software solutions and automate tests to develop, improve and validate real-world applications, combining full-stack development, API integration and workflow automation.",
+    "button": "Contact",
+    "viewProjects": "View projects",
+    "chips": {
+      "automation": "Automation",
+      "ai": "AI"
     }
+  },
+  "aboutMe": {
+    "title": "About Me",
+    "paragraph1": "I am a software engineer with more than 4 years of experience, specializing in full-stack development, QA automation, and software troubleshooting.",
+    "paragraph2": "I have worked in a variety of settings, ranging from developing and maintaining tools for Mercado Libre’s operations to creating web and e-commerce solutions as a freelancer. I currently work at Claro, where I am involved in the automation and validation of APIs and workflows for a large-scale project.",
+    "paragraph3": "This diversity allowed me to develop a flexible approach to my work, combining technical and functional insights to find solutions. I incorporate artificial intelligence tools into my workflow to learn from and optimize processes, while always maintaining a technical perspective on the solutions I implement.",
+    "button": "Download Resume",
+    "cards": {
+      "fullstack": {
+        "title": "Full Stack",
+        "text": "End-to-end web applications with React, Angular, Node.js, Supabase and relational databases."
+      },
+      "qa": {
+        "title": "QA Automation",
+        "text": "E2E and API testing with Cypress, Cucumber/Gherkin and mocks across critical system flows."
+      },
+      "ai": {
+        "title": "Applied AI",
+        "text": "I use Claude and ChatGPT in my workflow and automate processes with AI, keeping technical judgment in the loop."
+      }
+    }
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "items": {
+      "isthar": {
+        "title": "Isthar - QA Automation",
+        "description": "Large-scale enterprise project focused on automating and validating operational workflows. I develop E2E and API tests using Cypress and Gherkin, integrating validations across interfaces, external services, and databases. I work closely with the development team to identify issues and ensure workflow stability before production.",
+        "role": "QA Automation · E2E & API Testing"
+      },
+      "matcheador": {
+        "title": "Matcheador Platform",
+        "description": "Internal platform used daily by Mercado Libre commercial analysts to analyze listings and compare them with competitors. It replaced Excel-based processes and centralized the management of initiatives, tasks, and results. I contributed to full-stack development, database optimization, and user experience design.",
+        "role": "Full Stack Development"
+      },
+      "extension": {
+        "title": "Matcheador Extension",
+        "description": "Advanced Google Chrome extension developed to optimize product matching tasks at Mercado Libre. It dynamically reads tasks from a database and adapts its interface according to the task type, opening comparison windows between Mercado Libre and its competitors.",
+        "role": "Full Stack Development"
+      },
+      "consultorio": {
+        "title": "Consultorio CM&T",
+        "description": "Management system developed to digitalize the operations of a trauma clinic. It centralizes patients, professionals, appointments, and medical records, and includes a self-service portal for patients. Freelance project developed from scratch and currently in production.",
+        "role": "Full Stack Development"
+      },
+      "courtcenter": {
+        "title": "Court Center",
+        "description": "Management system developed to digitalize the operations of a padel club. It centralizes court reservations, bookings, classes, and court management within a single platform. Freelance project developed from scratch and currently in production.",
+        "role": "Full Stack Development"
+      },
+      "pola": {
+        "title": "Pola Outfits",
+        "description": "Development and optimization of an e-commerce store built on Tienda Nube, including catalog organization and management, store design and code customization, and continuous improvements to navigation and shopping experience. I currently provide ongoing support and contribute to the platform's evolution.",
+        "role": "E-commerce Development"
+      },
+      "inmobiliaria": {
+        "title": "Real Estate",
+        "role": "Full Stack Development · Demo",
+        "description": "Website and property catalog for a real estate agency. It includes filtered search, property detail pages, a contact form, and an admin panel to publish, edit, and feature listings. Demo project built from scratch."
+      }
+    },
+    "buttons": {
+      "details": "View details",
+      "visit": "Visit site",
+      "code": "View code",
+      "close": "Close"
+    },
+    "filters": {
+      "all": "All",
+      "professional": "Professional",
+      "freelance": "Freelance"
+    }
+  },
+  "technologies": {
+    "title": "Technologies",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend & Databases",
+      "tools": "Tools & Infrastructure",
+      "ai": "AI & Automation"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email Address",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending...",
+    "success": "Message sent successfully",
+    "error": "Something went wrong, please try again later.",
+    "incomplete": "You must complete all the fields",
+    "whatsappMessage": "Hi Federico, I saw your portfolio and would like to get in touch.",
+    "emailDirect": "Email",
+    "orForm": "Or leave me a message here:"
+  },
+  "experience": {
+    "title": "Experience",
+    "items": {
+      "claro": {
+        "role": "QA Automation Engineer",
+        "company": "Claro",
+        "place": "Dominican Republic",
+        "period": "Jul 2026 – Present",
+        "points": [
+          "End-to-end test automation with Cypress, TypeScript and Cucumber/Gherkin covering critical system flows.",
+          "API and backend service testing, using mocks to simulate responses and cover different scenarios.",
+          "Issue analysis and feature tracking within agile teams using GitLab repositories."
+        ]
+      },
+      "freelance": {
+        "role": "Full Stack Developer",
+        "company": "Freelance",
+        "place": "Argentina",
+        "period": "Feb 2024 – Present",
+        "points": [
+          "Web-based medical records (EHR) platform for a trauma clinic: patients, appointments, medical histories, prescriptions and calendars.",
+          "REST APIs with Node.js and Express, plus relational database design and modeling.",
+          "E2E testing with Cypress and Gherkin, and ongoing maintenance of the system."
+        ]
+      },
+      "kelsoft": {
+        "role": "Full Stack Developer",
+        "company": "Grupo Kelsoft",
+        "place": "Argentina",
+        "period": "Jan 2023 – Present",
+        "points": [
+          "Frontend applications with Angular, React and TypeScript, focused on improving user experience.",
+          "REST APIs, backend services and databases with Node.js, Supabase, PostgreSQL and MySQL.",
+          "Internal tools and browser extensions that automate searches, validations and repetitive tasks.",
+          "Deployment and maintenance on AWS, Vercel and Netlify."
+        ]
+      },
+      "education": {
+        "role": "University Technician in Computer Application Development",
+        "company": "Universidad del Centro de la Provincia de Buenos Aires",
+        "place": "Argentina",
+        "period": "2020 – 2024",
+        "points": []
+      }
+    }
+  }
 }

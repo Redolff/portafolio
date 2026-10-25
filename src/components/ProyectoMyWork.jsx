@@ -1,26 +1,11 @@
 import './ProyectosMyWork.css';
-import { Carousel } from "react-bootstrap";
+import { useState } from "react";
+import { Carousel, Modal } from "react-bootstrap";
 import { useScrollEffect } from "../hooks/useScrollEfect";
 import { useTranslation } from "react-i18next";
 
-import projWorkPlataformaHome from "../assets/Plataforma-Matcheador.png";
 import projWorkPlataformaDashboard from "../assets/PlataformaMatcheador-Dashboard.png";
 import projWorkPlataformaSection from "../assets/PlataformaMatcheador-Iniciativas.png";
-
-import projWorkConsultorio from "../assets/Consultorio-CMT.png";
-import projWorkConsultorioAgenda from "../assets/Consultorio-CMT-Dashboard.png";
-import projWorkConsultorioPatients from "../assets/Consultorio-CMT-horarios.png";
-
-import projWorkCourtCenterReservations from "../assets/CourtCenter-Reservas.jpeg";
-import projWorkCourtCenter from "../assets/CourtCenter.png";
-import projWorkCourtCenterTurns from "../assets/CourtCenter-Turnos.png";
-
-import projWorkIsthar from "../assets/Isthar-Fake.png";
-
-import projWorkPola from "../assets/Pola-Outfits.png";
-import projWorkPolaHome from "../assets/PolaOutfits-Home.png";
-import projWorkPolaCategory from "../assets/PolaOutfits-Categorias.png";
-
 import projWorkExtension from "../assets/ExtensionMatcheador.png";
 
 import react from "../assets/react.png";
@@ -38,116 +23,175 @@ import tiendaNube from "../assets/tiendaNube.png"
 import mongoDB from '../assets/mongoDB.png'
 import postman from "../assets/postman.png"
 
+const projectImages = import.meta.glob("../assets/projects/*.webp", {
+    eager: true,
+    import: "default",
+});
+const img = (name) => projectImages[`../assets/projects/${name}.webp`];
+
+const myWorkProjects = [
+    {
+        id: "isthar",
+        category: "professional",
+        images: [img("qa-automation")],
+        tech: [
+            { name: "Cypress", icon: cypress },
+            { name: "TypeScript", icon: typescript },
+            { name: "JavaScript", icon: javascript },
+            { name: "MongoDB", icon: mongoDB },
+            { name: "Postman", icon: postman }
+        ],
+        demo: null,
+        github: null
+    },
+    {
+        id: "matcheador",
+        category: "professional",
+        images: [projWorkPlataformaDashboard, projWorkPlataformaSection],
+        tech: [
+            { name: "React", icon: react },
+            { name: "TypeScript", icon: typescript },
+            { name: "Supabase", icon: supabase },
+            { name: "PostgreSQL", icon: postgreSQL },
+            { name: "Slack", icon: slack }
+        ],
+        demo: "https://matcheador.grupokelsoft.com/dashboard/matcheador",
+        github: null
+    },
+    {
+        id: "extension",
+        category: "professional",
+        images: [projWorkExtension],
+        tech: [
+            { name: "Javascript", icon: javascript },
+            { name: "TypeScript", icon: typescript },
+            { name: "Supabase", icon: supabase },
+            { name: "PostgreSQL", icon: postgreSQL },
+            { name: "Slack", icon: slack }
+        ],
+        demo: null,
+        github: null
+    },
+    {
+        id: "consultorio",
+        category: "freelance",
+        images: [
+            img("cmt-1-dashboard"),
+            img("cmt-2-turnos"),
+            img("cmt-4-datos-paciente"),
+            img("cmt-7-historia-medica"),
+            img("cmt-11-celular-paciente")
+        ],
+        tech: [
+            { name: "React", icon: react },
+            { name: "TypeScript", icon: typescript },
+            { name: "Node.js", icon: nodejs },
+            { name: "Supabase", icon: supabase },
+            { name: "PostgreSQL", icon: postgreSQL },
+            { name: "Cypress", icon: cypress }
+        ],
+        demo: "https://consultorio-m-t.vercel.app/",
+        github: null
+    },
+    {
+        id: "courtcenter",
+        category: "freelance",
+        images: [
+            img("cc-1-horario"),
+            img("cc-2-reservas"),
+            img("cc-3-calendario"),
+            img("cc-5-clientes"),
+            img("cc-8-celular-reservar")
+        ],
+        tech: [
+            { name: "Angular", icon: angular },
+            { name: "TypeScript", icon: typescript },
+            { name: "PHP", icon: php },
+            { name: "MySQL", icon: mysql }
+        ],
+        demo: "https://tus-canchas-padel.vercel.app/",
+        github: "https://github.com/Redolff/canchas-padel"
+    },
+    {
+        id: "inmobiliaria",
+        category: "freelance",
+        images: [
+            img("inm-1-portada"),
+            img("inm-3-filtros"),
+            img("inm-5-detalle"),
+            img("inm-9-admin-listado"),
+            img("inm-12-celular-publico")
+        ],
+        tech: [
+            { name: "Angular", icon: angular },
+            { name: "TypeScript", icon: typescript },
+            { name: "Supabase", icon: supabase }
+        ],
+        demo: "https://inmobilaria-adan-gonzales.vercel.app/",
+        github: "https://github.com/Redolff/inmobilaria-adan-gonzales"
+    },
+    {
+        id: "pola",
+        category: "freelance",
+        images: [
+            img("pola-1-portada"),
+            img("pola-2-categorias"),
+            img("pola-4-producto"),
+            img("pola-7-celular")
+        ],
+        tech: [
+            { name: "JavaScript", icon: javascript },
+            { name: "Tienda Nube", icon: tiendaNube }
+        ],
+        demo: "https://polaoutfits.com/",
+        github: null
+    },
+];
+
+const filters = ["all", "professional", "freelance"];
+
+const ProjectLinks = ({ project, t }) => (
+    <>
+        {project.demo && (
+            <a
+                className="work-link"
+                href={project.demo}
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                {t("projects.buttons.visit")}
+                <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+        )}
+        {project.github && (
+            <a
+                className="work-link"
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                {t("projects.buttons.code")}
+                <i className="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+        )}
+    </>
+);
+
 const ProyectosMyWork = () => {
     const [visible] = useScrollEffect("scrollEffectProyects");
     const { t } = useTranslation();
+    const [filter, setFilter] = useState("all");
+    const [selected, setSelected] = useState(null);
 
-    const projectsTranslations = t("projects.items", {
-        returnObjects: true
+    const shown = myWorkProjects.filter(
+        (project) => filter === "all" || project.category === filter
+    );
+    const selectedProject = myWorkProjects.find((project) => project.id === selected);
+    const content = (id) => ({
+        title: t(`projects.items.${id}.title`),
+        role: t(`projects.items.${id}.role`),
+        description: t(`projects.items.${id}.description`),
     });
-
-    const myWorkProjects = [
-        {
-            category: "professional",
-            role: "QA Automation · E2E & API Testing",
-            images: [
-                projWorkIsthar
-            ],
-            tech: [
-                { name: "Cypress", icon: cypress },
-                { name: "TypeScript", icon: typescript },
-                { name: "JavaScript", icon: javascript },
-                { name: "MongoDB", icon: mongoDB },
-                { name: "Postman", icon: postman }
-            ],
-            demo: null,
-            github: null
-        },
-        {
-            category: "professional",
-            role: "Full Stack Development",
-            images: [
-                projWorkPlataformaDashboard,
-                projWorkPlataformaSection
-            ],
-            tech: [
-                { name: "React", icon: react },
-                { name: "TypeScript", icon: typescript },
-                { name: "Supabase", icon: supabase },
-                { name: "PostgreSQL", icon: postgreSQL },
-                { name: "Slack", icon: slack }
-            ],
-            demo: "https://matcheador.grupokelsoft.com/dashboard/matcheador",
-            github: null
-        },
-        {
-            category: "professional",
-            role: "Full Stack Development",
-            images: [
-                projWorkExtension,
-            ],
-            tech: [
-                { name: "Javascript", icon: javascript },
-                { name: "TypeScript", icon: typescript },
-                { name: "Supabase", icon: supabase },
-                { name: "PostgreSQL", icon: postgreSQL },
-                { name: "Slack", icon: slack }
-            ],
-            demo: null,
-            github: null
-        },
-        {
-            category: "freelance",
-            role: "Full Stack Development",
-            images: [
-                projWorkConsultorio,
-                projWorkConsultorioAgenda,
-                projWorkConsultorioPatients
-            ],
-            tech: [
-                { name: "React", icon: react },
-                { name: "TypeScript", icon: typescript },
-                { name: "Node.js", icon: nodejs },
-                { name: "Supabase", icon: supabase },
-                { name: "PostgreSQL", icon: postgreSQL },
-                { name: "Cypress", icon: cypress }
-            ],
-            demo: "https://consultorio-m-t.vercel.app/",
-            github: null
-        },
-        {
-            category: "freelance",
-            role: "Full Stack Development",
-            images: [
-                projWorkCourtCenter,
-                projWorkCourtCenterReservations,
-                projWorkCourtCenterTurns
-            ],
-            tech: [
-                { name: "Angular", icon: angular },
-                { name: "TypeScript", icon: typescript },
-                { name: "PHP", icon: php },
-                { name: "MySQL", icon: mysql }
-            ],
-            demo: "https://consultorio-m-t.vercel.app/",
-            github: null
-        },
-        {
-            category: "freelance",
-            role: "E-commerce Development",
-            images: [
-                projWorkPola,
-                projWorkPolaHome,
-                projWorkPolaCategory
-            ],
-            tech: [
-                { name: "JavaScript", icon: javascript },
-                { name: "Tienda Nube", icon: tiendaNube }
-            ],
-            demo: "https://polaoutfits.com/",
-            github: null
-        },
-    ];
 
     return (
         <section
@@ -157,128 +201,130 @@ const ProyectosMyWork = () => {
             <div className="projects-container">
 
                 <header className="projects-header">
-                    <h1>
-                        {t("projects.title")}
-                    </h1>
+                    <span className="projects-eyebrow">// 03</span>
+                    <h1>{t("projects.title")}</h1>
+
+                    <div className="projects-filters" role="group">
+                        {filters.map((key) => (
+                            <button
+                                key={key}
+                                type="button"
+                                className={filter === key ? "active" : ""}
+                                aria-pressed={filter === key}
+                                onClick={() => setFilter(key)}
+                            >
+                                {t(`projects.filters.${key}`)}
+                            </button>
+                        ))}
+                    </div>
                 </header>
 
-                <div className="projects-list">
-
-                    {["professional", "freelance"].map((category) => {
-
-                        const categoryProjects = myWorkProjects.filter(
-                            (project) => project.category === category
-                        );
-
-                        if (!categoryProjects.length) return null;
+                <div className="projects-grid">
+                    {shown.map((project) => {
+                        const { title, role } = content(project.id);
 
                         return (
-                            <div className="projects-category" key={category}>
+                            <article className="work-card" key={project.id}>
+                                <button
+                                    type="button"
+                                    className="work-card-open"
+                                    onClick={() => setSelected(project.id)}
+                                    aria-label={`${t("projects.buttons.details")}: ${title}`}
+                                >
+                                    <div className="work-card-media">
+                                        <img src={project.images[0]} alt="" loading="lazy" />
+                                        <span className="work-card-badge">
+                                            {t(`projects.filters.${project.category}`)}
+                                        </span>
+                                    </div>
 
-                                <header className="projects-category-header">
-                                    <span>
-                                        {category === "professional"
-                                            ? "Professional Work"
-                                            : "Freelance Work"
-                                        }
-                                    </span>
-                                </header>
+                                    <div className="work-card-body">
+                                        <div className="work-card-head">
+                                            <h2>{title}</h2>
+                                            <i className="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                        </div>
+                                        <p className="work-card-role">{role}</p>
+                                    </div>
+                                </button>
 
-                                <div className="projects-category-list">
-
-                                    {categoryProjects.map((project) => {
-
-                                        const originalIndex = myWorkProjects.indexOf(project);
-                                        const projectContent = projectsTranslations[originalIndex];
-
-                                        return (
-                                            <article
-                                                className={`project ${project.images.length === 1
-                                                        ? "project-single-image"
-                                                        : ""
-                                                    }`}
-                                                key={projectContent.title}
-                                            >
-
-                                                <div className="project-info">
-
-                                                    <span className="project-role">
-                                                        {project.role}
-                                                    </span>
-
-                                                    <h2>
-                                                        {projectContent.title}
-                                                    </h2>
-
-                                                </div>
-
-                                                <div className="project-gallery">
-                                                    {project.images.length === 1 ? (
-                                                        <div className="project-gallery-image">
-                                                            <img
-                                                                src={project.images[0]}
-                                                                alt={projectContent.title}
-                                                            />
-                                                        </div>
-                                                    ) : (
-                                                        <Carousel
-                                                            className="project-carousel"
-                                                            interval={null}
-                                                        >
-                                                            {project.images.map((image, imageIndex) => (
-                                                                <Carousel.Item key={imageIndex}>
-                                                                    <div className="project-gallery-image">
-                                                                        <img
-                                                                            src={image}
-                                                                            alt={`${projectContent.title} - ${imageIndex + 1}`}
-                                                                        />
-                                                                    </div>
-                                                                </Carousel.Item>
-                                                            ))}
-                                                        </Carousel>
-                                                    )}
-
-                                                </div>
-
-                                                <div className="project-description">
-
-                                                    <p>
-                                                        {projectContent.description}
-                                                    </p>
-
-                                                    <div className="project-technologies">
-                                                        {project.tech.map((technology) => (
-                                                            <span
-                                                                className="technology"
-                                                                key={technology.name}
-                                                            >
-                                                                {technology.icon && (
-                                                                    <img
-                                                                        src={technology.icon}
-                                                                        alt=""
-                                                                    />
-                                                                )}
-
-                                                                {technology.name}
-                                                            </span>
-                                                        ))}
-                                                    </div>
-
-                                                </div>
-
-                                            </article>
-                                        );
-                                    })}
-
+                                <div className="work-card-footer">
+                                    <div className="work-card-tech">
+                                        {project.tech.slice(0, 3).map((technology) => (
+                                            <span key={technology.name}>{technology.name}</span>
+                                        ))}
+                                        {project.tech.length > 3 && (
+                                            <span>+{project.tech.length - 3}</span>
+                                        )}
+                                    </div>
+                                    <div className="work-card-links">
+                                        <ProjectLinks project={project} t={t} />
+                                    </div>
                                 </div>
-
-                            </div>
+                            </article>
                         );
                     })}
-
                 </div>
 
             </div>
+
+            <Modal
+                show={Boolean(selectedProject)}
+                onHide={() => setSelected(null)}
+                size="xl"
+                centered
+                className="work-modal-root"
+                dialogClassName="work-modal"
+            >
+                {selectedProject && (
+                    <>
+                        <Modal.Header closeButton closeLabel={t("projects.buttons.close")}>
+                            <div>
+                                <span className="work-card-role">
+                                    {content(selectedProject.id).role}
+                                </span>
+                                <Modal.Title as="h2">
+                                    {content(selectedProject.id).title}
+                                </Modal.Title>
+                            </div>
+                        </Modal.Header>
+
+                        <Modal.Body>
+                            <Carousel
+                                className="work-carousel"
+                                interval={null}
+                                controls={selectedProject.images.length > 1}
+                                indicators={selectedProject.images.length > 1}
+                            >
+                                {selectedProject.images.map((image, imageIndex) => (
+                                    <Carousel.Item key={imageIndex}>
+                                        <img
+                                            src={image}
+                                            alt={`${content(selectedProject.id).title} - ${imageIndex + 1}`}
+                                        />
+                                    </Carousel.Item>
+                                ))}
+                            </Carousel>
+
+                            <p className="work-modal-description">
+                                {content(selectedProject.id).description}
+                            </p>
+
+                            <div className="work-modal-tech">
+                                {selectedProject.tech.map((technology) => (
+                                    <span className="technology" key={technology.name}>
+                                        {technology.icon && <img src={technology.icon} alt="" />}
+                                        {technology.name}
+                                    </span>
+                                ))}
+                            </div>
+
+                            <div className="work-card-links">
+                                <ProjectLinks project={selectedProject} t={t} />
+                            </div>
+                        </Modal.Body>
+                    </>
+                )}
+            </Modal>
         </section>
     );
 };

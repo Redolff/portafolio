@@ -3,8 +3,13 @@ import { useEffect, useState } from "react";
 import { useScrollEffect } from "../hooks/useScrollEfect";
 import { useTranslation } from "react-i18next";
 
+const WHATSAPP_NUMBER = "5491128661758"
+const EMAIL = "redolfofederico@gmail.com"
+const LINKEDIN = "https://www.linkedin.com/in/federico-nahuel-redolfo/"
+
 const Contacto = () => {
     const { t } = useTranslation()
+    const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t("contact.whatsappMessage"))}`
 
     const formInitialDetails = {
         firstName: "",
@@ -31,39 +36,46 @@ const Contacto = () => {
     }
 
     const handleSubmit = async (e) => {
+        e.preventDefault();
         if (formDetails.message === "" || formDetails.email === "" ||
             formDetails.firstName === "" || formDetails.lastName === "") {
             return setStatus({
-                succes: true,
+                success: false,
                 message: t("contact.incomplete")
             })
         }
-        e.preventDefault();
         setButtonText(t('contact.sending'))
-        let response = await fetch(
-            "https://backend-portafolio-liard.vercel.app/contact",
-            {
-                method: 'POST',
-                headers: {
-                    "Content-type": "application/json;charset=utf-8",
-                },
-                body: JSON.stringify(formDetails),
+        try {
+            const response = await fetch(
+                "https://backend-portafolio-liard.vercel.app/contact",
+                {
+                    method: 'POST',
+                    headers: {
+                        "Content-type": "application/json;charset=utf-8",
+                    },
+                    body: JSON.stringify(formDetails),
+                }
+            );
+            const result = await response.json();
+            if (result.code === 200) {
+                setFormDetails(formInitialDetails)
+                setStatus({
+                    success: true,
+                    message: t("contact.success")
+                })
+            } else {
+                setStatus({
+                    success: false,
+                    message: t("contact.error"),
+                });
             }
-        );
-        setButtonText(t("contact.send")) 
-        let result = await response.json();
-        console.log(result);
-        setFormDetails(formInitialDetails)
-        if (result.code === 200) {
+        } catch {
             setStatus({
-                succes: true,
-                message: t("contact.success")
-            })
-        } else {
-            setStatus({
-                succes: false,
+                success: false,
                 message: t("contact.error"),
             });
+        } finally {
+            setButtonText(t("contact.send"))
         }
     }
 
@@ -72,7 +84,26 @@ const Contacto = () => {
             className={`scrollEffectContact ${visible && "visible"}`}
             id="contact"
         >
+            <span className="section-eyebrow">// 05</span>
             <h1>{t("contact.title")}</h1>
+
+            <div className="contact-direct">
+                <a className="contact-direct-item contact-whatsapp" href={whatsappLink} target="_blank" rel="noopener noreferrer">
+                    <i className="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <a className="contact-direct-item" href={`mailto:${EMAIL}`}>
+                    <i className="fa-solid fa-envelope" aria-hidden="true"></i>
+                    <span>{t("contact.emailDirect")}</span>
+                </a>
+                <a className="contact-direct-item" href={LINKEDIN} target="_blank" rel="noopener noreferrer">
+                    <i className="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+
+            <p className="contact-or">{t("contact.orForm")}</p>
+
             <Container className="d-flex">
                 <form onSubmit={handleSubmit}>
                     <Row className="form-contact">
