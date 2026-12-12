@@ -10,18 +10,17 @@
     "eyebrow": "SOFTWARE ENGINEER",
     "experience": "+4 años de experiencia",
     "title": "Federico Redolfo",
-    "subtitle": "Full Stack • QA Automation • API Testing",
-    "description": "Desarrollo soluciones de software y automatizo pruebas para construir, mejorar y validar aplicaciones reales, combinando desarrollo full stack, integración de APIs y automatización de flujos.",
+    "subtitle": "QA Automation • Full Stack • API Testing",
+    "description": "Automatizo pruebas y desarrollo soluciones de software para construir, mejorar y validar aplicaciones reales, combinando automatización de flujos, desarrollo full stack e integración de APIs.",
     "button": "Contacto",
     "viewProjects": "Ver proyectos",
     "chips": {
-      "automation": "Automatización",
-      "ai": "IA"
+      "automation": "Automatización"
     }
   },
   "aboutMe": {
     "title": "Sobre mí",
-    "paragraph1": "Soy Desarrollador de Software con más de 4 años de experiencia, con un perfil orientado al desarrollo Full Stack, QA Automation y resolución de problemas de software.",
+    "paragraph1": "Soy Desarrollador de Software con más de 4 años de experiencia, con un perfil orientado a QA Automation, desarrollo Full Stack y resolución de problemas de software.",
     "paragraph2": "He trabajado en distintos contextos, desde el desarrollo y mantenimiento de herramientas para operaciones de Mercado Libre, hasta la creación de soluciones web y e-commerce como Freelance. Actualmente trabajo en Claro, participando en la automatización y validación de APIs y flujos de un proyecto de gran escala.",
     "paragraph3": "Esta diversidad me permitió desarrollar una forma de trabajo adaptable, combinando visión técnica y funcional para encontrar soluciones. Incorporo herramientas de Inteligencia Artificial en mi flujo de trabajo para aprender y optimizar procesos, manteniendo siempre el criterio técnico sobre las soluciones que implemento.",
     "button": "Descargar CV",
@@ -126,6 +125,8 @@
         "points": [
           "Pruebas automatizadas end-to-end con Cypress, TypeScript y Cucumber/Gherkin sobre flujos críticos de un proyecto de gran escala.",
           "Pruebas de API y servicios backend con Postman y Cypress, con mocks y datos de prueba en MongoDB cuando el backend aún no está en producción.",
+          "Validación de APIs REST y GraphQL y de eventos en Apache Kafka (Avro), con verificación de datos en Oracle, PostgreSQL y MongoDB; entornos con Docker y Kubernetes.",
+          "Trabajo en Java con Spring Boot y Quarkus, con pruebas unitarias y de integración en JUnit y Jest.",
           "Pruebas integradas en pipelines de CI/CD con GitLab; análisis y debugging de incidencias en equipos ágiles."
         ]
       },
@@ -144,7 +145,7 @@
         "role": "Desarrollador Full Stack",
         "company": "Grupo Kelsoft",
         "place": "Argentina",
-        "period": "Ene 2023 – Jul 2026",
+        "period": "Ene 2023 – Dic 2026",
         "points": [
           "Plataforma interna Matcheador (React, TypeScript, Hooks) y su extensión de Chrome, usadas a diario por unos 100 usuarios para analizar publicaciones de Mercado Libre.",
           "Backend en Supabase (PostgreSQL): carga de tareas exportadas a Mercado Libre, funciones RPC para optimizar consultas y un bot que notifica eventos a Slack.",

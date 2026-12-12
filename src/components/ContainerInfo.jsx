@@ -17,8 +17,8 @@ const chips = [
   { name: "Cypress", icon: cypress, className: "chip-4" },
   { name: "TypeScript", icon: typescript, className: "chip-5" },
   { name: "Node.js", icon: nodejs, className: "chip-6" },
-  { name: "MongoDB", icon: mongoDB, className: "chip-7" },
-  { name: "AI", fa: "fa-solid fa-wand-magic-sparkles", translate: "ai", className: "chip-8" },
+  { name: "Cucumber · BDD", fa: "fa-solid fa-list-check", className: "chip-7" },
+  { name: "MongoDB", icon: mongoDB, className: "chip-8" },
 ];
 
 const ContainerInfo = () => {

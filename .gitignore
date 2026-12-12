@@ -25,3 +25,9 @@ dist-ssr
 
 # Playwright MCP artifacts
 .playwright-mcp/
+
+# Variables de entorno y claves
+.env
+.env.*
+*.pem
+*.key

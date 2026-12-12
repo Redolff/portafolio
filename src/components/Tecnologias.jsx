@@ -1,6 +1,7 @@
 import react from "../assets/react.png"
 import node from "../assets/nodejs.png"
 import js from "../assets/js.png"
+import java from "../assets/java.png"
 import ts from '../assets/typescript.png'
 import css from "../assets/css.png"
 import html from "../assets/html.png"
@@ -42,6 +43,7 @@ const Tecnologias = () => {
 
         backend: [
             { name: "NodeJS", icon: node },
+            { name: "Java", icon: java },
             { name: "PHP", icon: php },
             { name: "PostgreSQL", icon: postgresql },
             { name: "MySQL", icon: mysql },

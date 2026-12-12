@@ -2,8 +2,8 @@ import { useScrollEffect } from '../hooks/useScrollEfect';
 import { useTranslation } from 'react-i18next';
 
 const cards = [
-    { key: "fullstack", icon: "fa-solid fa-layer-group" },
     { key: "qa", icon: "fa-solid fa-vial-circle-check" },
+    { key: "fullstack", icon: "fa-solid fa-layer-group" },
     { key: "ai", icon: "fa-solid fa-wand-magic-sparkles" },
 ];
 

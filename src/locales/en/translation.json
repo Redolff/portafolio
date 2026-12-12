@@ -10,18 +10,17 @@
     "eyebrow": "SOFTWARE ENGINEER",
     "experience": "+4 years of experience",
     "title": "Federico Redolfo",
-    "subtitle": "Full Stack • QA Automation • API Testing",
-    "description": "I build software solutions and automate tests to develop, improve and validate real-world applications, combining full-stack development, API integration and workflow automation.",
+    "subtitle": "QA Automation • Full Stack • API Testing",
+    "description": "I automate tests and build software solutions to develop, improve and validate real-world applications, combining workflow automation, full-stack development and API integration.",
     "button": "Contact",
     "viewProjects": "View projects",
     "chips": {
-      "automation": "Automation",
-      "ai": "AI"
+      "automation": "Automation"
     }
   },
   "aboutMe": {
     "title": "About Me",
-    "paragraph1": "I am a software engineer with more than 4 years of experience, specializing in full-stack development, QA automation, and software troubleshooting.",
+    "paragraph1": "I am a software engineer with more than 4 years of experience, specializing in QA automation, full-stack development, and software troubleshooting.",
     "paragraph2": "I have worked in a variety of settings, ranging from developing and maintaining tools for Mercado Libre’s operations to creating web and e-commerce solutions as a freelancer. I currently work at Claro, where I am involved in the automation and validation of APIs and workflows for a large-scale project.",
     "paragraph3": "This diversity allowed me to develop a flexible approach to my work, combining technical and functional insights to find solutions. I incorporate artificial intelligence tools into my workflow to learn from and optimize processes, while always maintaining a technical perspective on the solutions I implement.",
     "button": "Download Resume",
@@ -126,6 +125,8 @@
         "points": [
           "End-to-end test automation with Cypress, TypeScript and Cucumber/Gherkin on critical flows of a large-scale project.",
           "API and backend service testing with Postman and Cypress, using mocks and MongoDB test data while the backend is not yet in production.",
+          "Validation of REST and GraphQL APIs and Apache Kafka (Avro) events, with data checks in Oracle, PostgreSQL and MongoDB; Docker and Kubernetes environments.",
+          "Java development with Spring Boot and Quarkus, with unit and integration tests in JUnit and Jest.",
           "Tests integrated into CI/CD pipelines with GitLab; issue analysis and debugging within agile teams."
         ]
       },
@@ -144,7 +145,7 @@
         "role": "Full Stack Developer",
         "company": "Grupo Kelsoft",
         "place": "Argentina",
-        "period": "Jan 2023 – Jul 2026",
+        "period": "Jan 2023 – Dec 2026",
         "points": [
           "Internal Matcheador platform (React, TypeScript, Hooks) and its Chrome extension, used daily by about 100 users to analyze Mercado Libre listings.",
           "Backend on Supabase (PostgreSQL): task loading exported to Mercado Libre, RPC functions to optimize queries, and a bot that notifies events to Slack.",
