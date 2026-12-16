@@ -31,3 +31,6 @@ dist-ssr
 .env.*
 *.pem
 *.key
+
+# Versiones del CV por puesto: solo locales (repo publico)
+cv/versiones/

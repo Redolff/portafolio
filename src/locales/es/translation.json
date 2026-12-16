@@ -47,6 +47,11 @@
         "description": "Proyecto empresarial de gran escala enfocado en la automatización y validación de flujos operativos. Desarrollo pruebas E2E y de API utilizando Cypress y Gherkin, integrando validaciones sobre interfaces, servicios externos y bases de datos. Trabajo junto al equipo de desarrollo para detectar errores y garantizar la estabilidad de los flujos antes de llegar a producción.",
         "role": "QA Automation · E2E y API Testing"
       },
+      "aiagent": {
+        "title": "Agente de IA para pedidos por WhatsApp",
+        "role": "AI Engineer · Agentes y automatización",
+        "description": "Asistente conversacional para una distribuidora mayorista con más de 15 empleados, donde el dueño recibía unos 100 mensajes en un par de horas y anotaba los pedidos a mano. Responde consultas, entiende audios, toma el pedido con el día de entrega según la zona y deriva a una persona lo que no debe resolver solo. El modelo trabaja con herramientas y con las reglas del negocio en código, para que no invente precios, stock ni días, ni duplique pedidos. Incluye un panel para gestionar precios, stock, pedidos y clientes. Lo desarrollé con revisión técnica del equipo, lo desplegamos en el servidor del cliente y lo probé con el modelo real, con tests de regresión y pruebas adversariales."
+      },
       "matcheador": {
         "title": "Plataforma Matcheador",
         "description": "Plataforma interna utilizada diariamente por analistas comerciales de Mercado Libre para analizar publicaciones y compararlas con la competencia. Reemplazó procesos basados en Excel y centralizó la gestión de iniciativas, tareas y resultados. Participé en el desarrollo full stack, optimización de la base de datos y diseño de la experiencia de usuario.",

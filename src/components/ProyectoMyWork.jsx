@@ -22,6 +22,8 @@ import cypress from "../assets/cypress.webp";
 import tiendaNube from "../assets/tiendaNube.png"
 import mongoDB from '../assets/mongoDB.png'
 import postman from "../assets/postman.png"
+import nextjs from "../assets/next-js.svg";
+import chatgpt from "../assets/chatgpt.png";
 
 const projectImages = import.meta.glob("../assets/projects/*.webp", {
     eager: true,
@@ -40,6 +42,21 @@ const myWorkProjects = [
             { name: "JavaScript", icon: javascript },
             { name: "MongoDB", icon: mongoDB },
             { name: "Postman", icon: postman }
+        ],
+        demo: null,
+        github: null
+    },
+    {
+        id: "aiagent",
+        category: "professional",
+        images: [img("ai-agent")],
+        tech: [
+            { name: "OpenAI", icon: chatgpt },
+            { name: "TypeScript", icon: typescript },
+            { name: "Next.js", icon: nextjs },
+            { name: "PostgreSQL", icon: postgreSQL },
+            { name: "n8n" },
+            { name: "ManyChat" }
         ],
         demo: null,
         github: null

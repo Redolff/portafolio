@@ -47,6 +47,11 @@
         "description": "Large-scale enterprise project focused on automating and validating operational workflows. I develop E2E and API tests using Cypress and Gherkin, integrating validations across interfaces, external services, and databases. I work closely with the development team to identify issues and ensure workflow stability before production.",
         "role": "QA Automation · E2E & API Testing"
       },
+      "aiagent": {
+        "title": "AI Agent for WhatsApp Orders",
+        "role": "AI Engineer · Agents and automation",
+        "description": "Conversational assistant for a wholesale distributor with 15+ employees, where the owner got about 100 messages in a couple of hours and wrote orders down by hand. It answers questions, understands voice messages, takes the order with the delivery day for the customer's area and hands off to a person whatever it should not resolve on its own. The model works with tools and with the business rules in code, so it does not make up prices, stock or delivery days, or duplicate orders. It includes a dashboard to manage prices, stock, orders and customers. I developed it with technical review from the team, we deployed it on the client's server, and I tested it against the real model with regression and adversarial tests."
+      },
       "matcheador": {
         "title": "Matcheador Platform",
         "description": "Internal platform used daily by Mercado Libre commercial analysts to analyze listings and compare them with competitors. It replaced Excel-based processes and centralized the management of initiatives, tasks, and results. I contributed to full-stack development, database optimization, and user experience design.",
